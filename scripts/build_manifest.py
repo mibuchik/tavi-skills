@@ -256,8 +256,13 @@ def build_manifest() -> dict:
             print(f"  - {e}", file=sys.stderr)
         sys.exit(1)
 
-    # Sort featured skills first, then alphabetically by id
-    skills.sort(key=lambda s: (0 if s["featured"] else 1, s["id"]))
+    # Sort skill-router first, then other featured skills, then alphabetically by id
+    skills.sort(
+        key=lambda s: (
+            0 if s["id"] == "skill-router" else (1 if s["featured"] else 2),
+            s["id"],
+        )
+    )
 
     manifest = {
         "schemaVersion": 1,

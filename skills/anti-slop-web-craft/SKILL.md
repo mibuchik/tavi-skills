@@ -3,9 +3,8 @@ name: anti-slop-web-craft
 description: >-
   Жёсткий арт-дирекшн и анти-AI-слоп протокол для создания выдающихся веб-сайтов, интерфейсов, дашбордов и интерактивных браузерных приложений уровня дизайн-студии: 6 OKLCH дизайн-миров, выразительная типографика, реальный Canvas/WebGL/Web Audio интерактив, запрет шаблонных градиентов и обязательный аудит кода до сдачи. ОБЯЗАТЕЛЬНО загружай ДО написания первой строки HTML/CSS/JS для любой веб-задачи.
 category: frontend-ui
-tags: [web-design, anti-slop, ui-craft, oklch, typography, creative-coding, featured]
+tags: [web-design, anti-slop, ui-craft, oklch, typography, creative-coding]
 version: 1.0.0
-featured: true
 ---
 
 # Anti-Slop Web Craft — Жёсткий протокол студийного веб-дизайна

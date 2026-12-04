@@ -3,7 +3,7 @@
   "name": "XaLL Skills Marketplace",
   "repo": "mibuchik/xall-skills",
   "branch": "main",
-  "updatedAt": "2026-11-19T20:56:51Z",
+  "updatedAt": "2026-12-04T10:58:03Z",
   "categories": [
     {
       "id": "engineering",
@@ -128,32 +128,6 @@
   ],
   "skills": [
     {
-      "id": "anti-slop-web-craft",
-      "name": "anti-slop-web-craft",
-      "description": "Жёсткий арт-дирекшн и анти-AI-слоп протокол для создания выдающихся веб-сайтов, интерфейсов, дашбордов и интерактивных браузерных приложений уровня дизайн-студии: 6 OKLCH дизайн-миров, выразительная типографика, реальный Canvas/WebGL/Web Audio интерактив, запрет шаблонных градиентов и обязательный аудит кода до сдачи. ОБЯЗАТЕЛЬНО загружай ДО написания первой строки HTML/CSS/JS для любой веб-задачи.",
-      "category": "frontend-ui",
-      "tags": [
-        "web-design",
-        "anti-slop",
-        "ui-craft",
-        "oklch",
-        "typography",
-        "creative-coding",
-        "featured"
-      ],
-      "version": "1.0.0",
-      "featured": true,
-      "path": "skills/anti-slop-web-craft",
-      "totalBytes": 13403,
-      "files": [
-        {
-          "path": "SKILL.md",
-          "sha256": "557fd059a7ff84e13ff6b183a54a660c5c4703cdc7e5ecd1986906a5f441e3c7",
-          "bytes": 13403
-        }
-      ]
-    },
-    {
       "id": "skill-router",
       "name": "skill-router",
       "description": "Главный рекомендованный диспетчер скиллов XaLL. При каждом запросе анализирует задачу, подключает подходящие скиллы по 10 тематическим категориям, сверяет важные решения с актуальной документацией и проводит поэтапное планирование перед правками.",
@@ -198,6 +172,31 @@
           "path": "SKILL.md",
           "sha256": "ee969fbec72417c4cb4d7b325c6c4443d5cf5f49f0d77b79c5ba0d5b684141d2",
           "bytes": 3331
+        }
+      ]
+    },
+    {
+      "id": "anti-slop-web-craft",
+      "name": "anti-slop-web-craft",
+      "description": "Жёсткий арт-дирекшн и анти-AI-слоп протокол для создания выдающихся веб-сайтов, интерфейсов, дашбордов и интерактивных браузерных приложений уровня дизайн-студии: 6 OKLCH дизайн-миров, выразительная типографика, реальный Canvas/WebGL/Web Audio интерактив, запрет шаблонных градиентов и обязательный аудит кода до сдачи. ОБЯЗАТЕЛЬНО загружай ДО написания первой строки HTML/CSS/JS для любой веб-задачи.",
+      "category": "frontend-ui",
+      "tags": [
+        "web-design",
+        "anti-slop",
+        "ui-craft",
+        "oklch",
+        "typography",
+        "creative-coding"
+      ],
+      "version": "1.0.0",
+      "featured": false,
+      "path": "skills/anti-slop-web-craft",
+      "totalBytes": 13378,
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "c60beb1db94cb23bb2438979136b0fc22fe7b761619d60adc6b0594771cf36c0",
+          "bytes": 13378
         }
       ]
     },
