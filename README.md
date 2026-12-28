@@ -1,40 +1,45 @@
-# XaLL Skills Marketplace
+<img src="assets/brand/tavi.svg" width="76" alt="Tavi" />
 
-Official public registry of **100 curated agent skills** organized across **10 thematic categories** for **XaLL Desktop** and **XaLL Code**.
+# Tavi Skills
 
-Every skill lives in its own directory under `skills/<id>/` (`SKILL.md` + optional helper `references/` and `scripts/`). The auto-generated [`marketplace.json`](./marketplace.json) index records every file path and its **SHA-256** digest so clients download individual skills directly from `raw.githubusercontent.com` with cryptographic integrity verification and zero GitHub API rate limits.
+[Aperfold](https://aperfold.vercel.app) maintains **102 agent skills** across 10 categories for [Tavi Desktop](https://github.com/mibuchik/tavi-desktop) and [Tavi Code](https://github.com/mibuchik/tavi-code).
 
-## Featured Skill
+Browse the [skills directory](skills/) or start with [Skill Router](skills/skill-router/SKILL.md). It helps Tavi choose relevant skills for a request, plan changes, and verify the result.
 
-- **`skill-router`** (*Рекомендованный скилл*) — master dispatcher that analyzes each incoming request, routes to matching skills across all 10 categories, and enforces structured planning & verification before completion.
+## Using the registry
 
-## Categories (10 × 10 = 100 Skills)
+Refresh the skills marketplace in Tavi Desktop to see the latest catalog. Each skill has a `skills/<id>/SKILL.md` file and may include scripts or reference material. Review those files before installing a skill.
 
-1. **Инженерия и Архитектура (`engineering`)** — 10 skills
-2. **Отладка, Тесты и Качество (`debugging-qa`)** — 10 skills
-3. **Frontend и UI/UX (`frontend-ui`)** — 10 skills
-4. **Backend, API и Базы данных (`backend-db`)** — 10 skills
-5. **AI, LLM и Агенты (`ai-agents`)** — 10 skills
-6. **Linux, DevOps и Инфраструктура (`devops-linux`)** — 10 skills
-7. **Безопасность и Аудит (`security`)** — 10 skills
-8. **Данные, Python и Системы (`data-systems`)** — 10 skills
-9. **Геймдев, Minecraft и Медиа (`gamedev-media`)** — 10 skills
-10. **Продукт, Документация и Боты (`product-docs-bots`)** — 10 skills
+Clients can fetch [marketplace.json](https://raw.githubusercontent.com/mibuchik/tavi-skills/main/marketplace.json) and use each entry’s `path` and `files` to download just that skill. Check the byte count and SHA-256 of every file against the [manifest](marketplace.json) before installation.
 
-## Adding or Updating a Skill
+## Categories
 
-1. Create `skills/<skill-id>/SKILL.md` with YAML frontmatter:
+| Category | ID | Skills |
+| --- | --- | ---: |
+| Engineering & Architecture | `engineering` | 10 |
+| Debugging, QA & Testing | `debugging-qa` | 10 |
+| Frontend & UI/UX | `frontend-ui` | 11 |
+| Backend, APIs & Databases | `backend-db` | 10 |
+| AI, LLMs & Agents | `ai-agents` | 10 |
+| Linux, DevOps & Infra | `devops-linux` | 11 |
+| Security & Auditing | `security` | 10 |
+| Data, Python & Systems | `data-systems` | 10 |
+| GameDev, Minecraft & Media | `gamedev-media` | 10 |
+| Product, Docs & Bots | `product-docs-bots` | 10 |
+
+## Contributing a skill
+
+1. Create `skills/<id>/SKILL.md`. Use the directory name as the skill name. Begin with YAML front matter and follow it with instructions.
+
    ```yaml
    ---
    name: my-skill
-   description: Concise summary of what the skill does and when to trigger it.
+   description: Explain the task this skill handles and when to use it.
    category: engineering
-   tags: [tag1, tag2]
+   tags: [code, review]
    version: 1.0.0
    ---
    ```
-2. Regenerate and validate `marketplace.json`:
-   ```bash
-   python3 scripts/build_manifest.py
-   ```
-3. Commit and push — **XaLL Desktop** picks up updates automatically on refresh.
+
+2. Run `python3 scripts/build_manifest.py` from the repository root to validate the registry and regenerate the index.
+3. Review the diff and include the updated `marketplace.json` with your changes.

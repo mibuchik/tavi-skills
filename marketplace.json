@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "name": "XaLL Skills Marketplace",
-  "repo": "mibuchik/xall-skills",
+  "name": "Tavi Skills",
+  "repo": "mibuchik/tavi-skills",
   "branch": "main",
-  "updatedAt": "2026-12-04T10:58:03Z",
+  "updatedAt": "2026-12-28T13:40:55Z",
   "categories": [
     {
       "id": "engineering",
@@ -130,7 +130,7 @@
     {
       "id": "skill-router",
       "name": "skill-router",
-      "description": "Главный рекомендованный диспетчер скиллов XaLL. При каждом запросе анализирует задачу, подключает подходящие скиллы по 10 тематическим категориям, сверяет важные решения с актуальной документацией и проводит поэтапное планирование перед правками.",
+      "description": "Главный рекомендованный диспетчер скиллов Tavi. При каждом запросе анализирует задачу, подключает подходящие скиллы по 10 тематическим категориям, сверяет важные решения с актуальной документацией и проводит поэтапное планирование перед правками.",
       "category": "ai-agents",
       "tags": [
         "router",
@@ -139,15 +139,15 @@
         "planning",
         "dispatch"
       ],
-      "version": "1.0.0",
+      "version": "1.0.1",
       "featured": true,
       "path": "skills/skill-router",
-      "totalBytes": 6809,
+      "totalBytes": 6763,
       "files": [
         {
           "path": "SKILL.md",
-          "sha256": "a74f3102c3424033857917d31b1d11871be378563ee4fa60741f10ff5afc2eb9",
-          "bytes": 6809
+          "sha256": "4dfc0ebe476f11d911cd704cf63ee3ba5a99b6465b9027c3a5452237d498001b",
+          "bytes": 6763
         }
       ]
     },
@@ -2125,15 +2125,15 @@
         "blob",
         "isolation"
       ],
-      "version": "1.0.0",
+      "version": "1.0.1",
       "featured": false,
       "path": "skills/sandbox-iframe-csp",
-      "totalBytes": 2948,
+      "totalBytes": 2976,
       "files": [
         {
           "path": "SKILL.md",
-          "sha256": "d78aba52f3f0d8394434ca8b576b43463e73d9560ea16d44e212157c61d9a9f9",
-          "bytes": 2948
+          "sha256": "1a524fd73321dc4001836667158c5d14277c622b458bcc58a1b8832a6c2691ea",
+          "bytes": 2976
         }
       ]
     },

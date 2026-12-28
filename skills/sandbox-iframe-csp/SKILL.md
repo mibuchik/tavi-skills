@@ -4,7 +4,7 @@ description: >-
   Безопасная песочница для превью HTML/SVG/JS-артефактов: строгий `Content-Security-Policy`, `iframe sandbox` без `allow-same-origin` и UTF-8 Blob URLs.
 category: security
 tags: [csp, iframe, sandbox, blob, isolation]
-version: 1.0.0
+version: 1.0.1
 ---
 
 # Sandbox Iframe CSP
@@ -23,7 +23,7 @@ version: 1.0.0
 5. Общайся с песочницей (если нужно) только через валидируемый `postMessage` с проверкой `event.source`.
 
 ## Чеклист качества
-- [ ] Iframe-песочница не имеет доступа к `window.parent`, cookies, `localStorage` и `window.xallDesktop`
+- [ ] Iframe-песочница не имеет доступа к `parent.document`, cookies, `localStorage` и мосту Tavi Desktop (`window.taviDesktop`)
 - [ ] `fetch`/`XMLHttpRequest`/внешние `<img>` из артефакта блокируются политикой CSP
 - [ ] Кириллица и спецсимволы отображаются без кракозябр (`charset=utf-8`)
 

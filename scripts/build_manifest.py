@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build and validate marketplace.json for the XaLL Skills Marketplace."""
+"""Build and validate marketplace.json for the Tavi Skills."""
 
 from __future__ import annotations
 
@@ -266,8 +266,8 @@ def build_manifest() -> dict:
 
     manifest = {
         "schemaVersion": 1,
-        "name": "XaLL Skills Marketplace",
-        "repo": "mibuchik/xall-skills",
+        "name": "Tavi Skills",
+        "repo": "mibuchik/tavi-skills",
         "branch": "main",
         "updatedAt": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "categories": CATEGORIES,
